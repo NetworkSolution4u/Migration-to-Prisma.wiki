@@ -1,15 +1,1 @@
 Welcome to the Migration-to-Prisma wiki!
-# 🚀 Migration to Prisma Wiki
-
-Welcome to the central documentation hub for our Prisma migration. Use the quick links below to navigate the project details and strategy.
-
----
-
-### 📂 Quick Navigation
-
-*   **[Current State Assessment and Target](Current-State-Assessment-and-Target)**
-    *   Review our baseline infrastructure and future architecture goals.
-*   **[Migration Approach](Migration-Approach)**
-    *   Check the step-by-step technical strategy, execution phases, and timelines.
-
----
