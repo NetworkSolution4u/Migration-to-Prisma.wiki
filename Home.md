@@ -1,5 +1,5 @@
 Welcome to the Migration-to-Prisma wiki!
-# 🚀 Migration to Prisma Wiki
+# 🚀 Migration to Prisma
 
 Welcome to the central documentation hub for the Palo Alto Networks Prisma Access SASE migration. This space tracks our transition from the legacy MPLS architecture to a cloud-delivered security framework.
 
